@@ -1,4 +1,4 @@
-package br.com.comexlite.comexlite;
+package br.com.comexlite;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
